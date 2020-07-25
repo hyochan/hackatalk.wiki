@@ -4,7 +4,7 @@
 
 ### Doc
 
-- [hackatalk.website.dev](https://hackatalk.website.dev)
+- [website.hackatalk.dev](https://website.hackatalk.dev)
 
 **client**
 
